@@ -11,32 +11,34 @@ Hosted by Rackspace and JP Hyltin
 
 One-day scholastic tournament with rated and unrated sections. Whether you have played in numerous tournaments or are brand new to chess competitions, we have a section for you! Sets provided.
 
-*Free Entry!!! Free Food!!! Great Prizes*
+*Free Entry!!! Free Food!!! Great Prizes!!!*
 
 Sections
 ~~~~~~~~
-* Rated
-** Primary Rated Open
-** Elementary Rated Open
-** Elementary Rated JV
-** Middle School Rated Open
-** High School Rated Open
+* Rated (Requires Current US Chess Federation Membership and USCF Member Id)
+** Primary (K-3) Rated Open
+** Elementary (K-5) Rated Open
+** Elementary (K-5) Rated JV
+** Middle School (K-8) Rated Open
+** High School (K-12) Rated Open
 * Unrated
-** Primary Unrated Open
-** Elementary Unrated Open
-** Elementary Unrated JV
-** Middle School Unrated Open
-** Middle School Unrated JV
-** High School Unrated Open
-** Novice Unrated
+** Primary (K-3) Unrated Open
+** Elementary (K-5) Unrated Open
+** Elementary (K-5) Unrated JV
+** Middle School (K-8) Unrated Open
+** Middle School (K-8) Unrated JV
+** High School (K-12) Unrated Open
+** Novice (K-12) Unrated
+
+We strongly encourage participation in the rated sections. 
 
 Prizes:
 ~~~~~~~
-Each section offers two team trophies (best 4 players from the same school, minimum of 2), three individual trophies, and a trophy per grade level in the lower eligible section (e.g. Elementary section has trophies for best 3rd, 4th, 5th grader).
+Each section offers two team trophies (best 4 players from the same school, minimum of 2), three individual trophies. Individual winners in JV and Open Unrated sections must "move up" in future Rackspace tournaments. We will also offer grade level trophies in each section.
 
 Time Control:
 ~~~~~~~~~~~~~
-All games are G/25, d5. Bring a clock if at all possible.
+All games are G/25, d5. Bring a clock if at all possible. G/30 is an acceptable fall back for clocks which cannot do G/25, d5. Clocks may be introduced into games that start without them at tournament director discretion, based on clock availability.
 
 Schedule:
 ~~~~~~~~~
@@ -49,10 +51,7 @@ Awards: 4pm
 
 Registration:
 ~~~~~~~~~~~~~
-You must register in order to play. Onsite registration ok, but pre-registration is preferred!
-
-Online registration available soon.
-For more information, please contact Karin Johnson at karin.johnson@rackspace.com or 210-381-8342.
+You must register in order to play. Onsite registration is ok until 8am, but online pre-registration is preferred. Pre-registered players may check in until 8:30. Online registration is available at http://rackspacechess.com/tournaments/rax_fall_2013/registrations/new. For more information, please contact Karin Johnson at karin.johnson@rackspace.com or 210-381-8342.
 
 Location
 ~~~~~~~~
