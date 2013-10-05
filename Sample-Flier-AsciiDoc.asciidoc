@@ -30,15 +30,21 @@ Sections
 ** High School (K-12) Unrated Open
 ** Novice (K-12) Unrated
 
-We strongly encourage participation in the rated sections. 
+We encourage participation in the rated sections. Anyone with a rating already, should play in the rated sections. Participants may "play up". 
+
+Rated sections and Unrated Open and JV sections use the "touch move, touch take" rule. Sections may be merged, split, or rebalanced at tournament director discretion.
 
 Prizes:
 ~~~~~~~
-Each section offers two team trophies (best 4 players from the same school, minimum of 2), three individual trophies. Individual winners in JV and Open Unrated sections must "move up" in future Rackspace tournaments. We will also offer grade level trophies in each section.
+Each section besides Novice Unrated offers two team trophies based and three individual trophies. Team trophies are based on the total of the best scores (max 4, min 2) from each school. We will also offer some grade level trophies in each section. You may only win one individual trophy.
+
+The Novice Unrated section is informal, and is designed for kids who have not played in tournaments before. There are no prizes in this section, and "touch move, touch take" does not apply. We will try to pair kids of similar ages.
+
+Individual winners in JV and Open Unrated sections must move up to harder sections in future Rackspace tournaments. For example, JV section winners must play Open Unrated or Rated, and Open Unrated section winners must play rated.
 
 Time Control:
 ~~~~~~~~~~~~~
-All games are G/25, d5. Bring a clock if at all possible. G/30 is an acceptable fall back for clocks which cannot do G/25, d5. Clocks may be introduced into games that start without them at tournament director discretion, based on clock availability.
+All games are G/25, d5. Coaches and participants are encouraged to bring clocks if at all possible. G/30 is an acceptable fall back for clocks which cannot do G/25, d5. Clocks may be introduced into games that start without them at tournament director discretion, based on clock availability.
 
 Schedule:
 ~~~~~~~~~
@@ -57,5 +63,5 @@ Location
 ~~~~~~~~
 Rackspace
 5000 Walzem Rd
-(Walzem & I-35 in the old Windsor Park Mall, enter off Walzem just east of I-35 or (from the I-35 northbound access road just south of Walzem)
+(Walzem & I-35 in the old Windsor Park Mall, enter off Walzem just east of I-35 (by IHOP and Firestone) or (from the I-35 northbound access road just south of Walzem).
 San Antonio, TX 78218
