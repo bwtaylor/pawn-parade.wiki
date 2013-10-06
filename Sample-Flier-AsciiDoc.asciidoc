@@ -15,7 +15,7 @@ One-day scholastic tournament with rated and unrated sections. Whether you have 
 
 Sections
 ~~~~~~~~
-* Rated (Requires Current US Chess Federation Membership and USCF Member Id)
+* Rated
 ** Primary (K-3) Rated Open
 ** Elementary (K-5) Rated Open
 ** Elementary (K-5) Rated JV
@@ -30,13 +30,13 @@ Sections
 ** High School (K-12) Unrated Open
 ** Novice (K-12) Unrated
 
-We encourage participation in the rated sections. Anyone with a rating already, should play in the rated sections. Participants may "play up". 
+Rated sections require current membership in the US Chess Federation. We encourage participation in the rated sections. Anyone with a rating already, should play in the rated sections. 
 
 Rated sections and Unrated Open and JV sections use the "touch move, touch take" rule. Sections may be merged, split, or rebalanced at tournament director discretion.
 
 Prizes:
 ~~~~~~~
-Each section besides Novice Unrated offers two team trophies based and three individual trophies. Team trophies are based on the total of the best scores (max 4, min 2) from each school. We will also offer some grade level trophies in each section. You may only win one individual trophy.
+Each section besides Novice Unrated offers two team trophies based and three individual trophies. Team trophies are based on the total of the best scores (max 4, min 2) from each school. We will also offer  grade level trophies in each section. You may only win one individual trophy. 
 
 The Novice Unrated section is informal, and is designed for kids who have not played in tournaments before. There are no prizes in this section, and "touch move, touch take" does not apply. We will try to pair kids of similar ages.
 
