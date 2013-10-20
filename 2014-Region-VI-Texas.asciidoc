@@ -33,7 +33,7 @@ Sections
 * High School JV (9-12, U1000) 
 * Adult (All Others) 
    
-"*" indicates that some elementary and middle schools teach through a higher grade level than other schools and 
+\* indicates that some elementary and middle schools teach through a higher grade level than other schools and 
 players attending those schools will qualify for each section according to the school they are attending. 
 
 The organizer may merge sections of similar time controls if participation in any one section is less than 15 players. 
