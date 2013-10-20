@@ -145,11 +145,6 @@ The other hotel would accommodate those coming from the other side of San Antoni
 Organized By
 ~~~~~~~~~~~~
 
-John Paul Hyltin, Chief Tournament Director 
-Ross Johnson, Registrar / Chief Assistant Tournament Director 
-Robert Green, Facilities Coordinator / Assistant Tournament Director 
-
-Contact us: 
- Robert Green (Host Site / Registration Information) robert.green@nisd.net 210 854-3048 
- Ross Johnson (Registration Information) ross@homemail.org 
- John Paul Hyltin (Tournament Director Information) jphyltin@yahoo.com
+mailto:jphyltin@yahoo.com[John Paul Hyltin], Chief Tournament Director 
+mailto:ross@homemail.org [Ross Johnsonross@homemail.org , Registrar / Chief Assistant Tournament Director 
+mailto:robert.green@nisd.net[Robert Green], Facilities Coordinator / Assistant Tournament Director, 210 854-3048
