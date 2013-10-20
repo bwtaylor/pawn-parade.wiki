@@ -15,12 +15,7 @@ http://nisd.net/schools/info/187[Info/map] for Ralph Langley Elementary
 Register by Thursday the 20th of February to secure a first round pairing! Register Online (Not available at this time!)
 
 You must reside in the Region VI to participate, see eligibility below: 
-This is a one-day tournament with sections for all ages. Trophies and medals will be awarded to top contenders 
-in each scholastic section. The winner of each section is the 2014 Regional Champion for their section! 
-Trophies will also be awarded for top positions for teams participating in each section. Parent –Child trophies 
-will be awarded to top positions for those with relatives participating in the Adult section. All participants must 
-be USCF members. Please refer to these round times when requesting byes. February 2014 Supplement used 
-to determine section placement. 
+This is a one-day tournament with sections for all ages. Trophies and medals will be awarded to top contenders and teams (top 4 scoring players, minimum of 2) in each scholastic section. The winner of each section is the 2014 Regional Champion for their section! All participants must be USCF members. 
   
 Sections
 ~~~~~~~~ 
@@ -45,10 +40,6 @@ All non-championship sections will play G/30;d5 for rounds 1-3 and G/45;d5 for r
 sections will play G/45;d5 in rounds 1-3, and G/60;d5 in rounds 4-5. The organizer may merge sections of 
 similar time controls if participation in any one section is less than 15 players. 
 
-There will be a 1st, 2nd, and 3rd place team trophy awarded for each section. To qualify for a team award in each 
-section the top four players’ scores from all players from that team playing in that section will be counted. (A 
-team must have a minimum of two players to count as a team.) No team can win more than one team trophy for the same individual section, unless they register as separate teams. 
-
 This tournament is an official Texas Chess Association (TCA) sanctioned event. TCA has specific guidelines on 
 section placement. If you are unsure of which section you should choose, please read a description of the TCA 
 guidelines. Note: Chess notation is required in all sections above the Primary/K-1 levels.
@@ -69,8 +60,6 @@ Scholastic players -- Onsite registration is available 7:30am to 8:30am at the l
 may not be possible. Any registration received after Thursday February 20th or onsite may receive a ½ point 
 bye in round 1. Your entry must be paid in full by appropriate deadline in order to be ensured a pairing for round 1. If you request to pay onsite, you might not be paired for round 1. 
 
-Verifying your entry in the online preregistration list (see online registration link) will help clear up issues in 
-advance! We will make every effort to contact you (by email or phone) if we find a problem with your entry. 
 Eligibility: The Scholastic tournament is open to anyone who lives in or attends school in TCA’s Region 6, 
 which is comprised of the following Texas counties: Atascosa, Bandera, Bastrop, Bexar, Blanco, Burleson, 
 Burnett, Caldwell, Colorado, Comal, De Witt, Edwards, Fayette, Frio, Gillespie, Gonzales, Guadalupe, Hays, 
@@ -81,7 +70,7 @@ Williamson, Wilson.
 More Information
 ~~~~~~~~~~~~~~~~
 
-Information about food and snacks, hotels, downtime activities, and the adult section is detailed in the http://www.austinchesstournaments.com/flyers/2014Region%20VIChessChampionships.pdf[PDF flier].
+Information about trophies, requesting byes, food and snacks, hotels, downtime activities, and the adult section is detailed in the http://www.austinchesstournaments.com/flyers/2014Region%20VIChessChampionships.pdf[PDF flier].
 
 Organized By
 ~~~~~~~~~~~~
