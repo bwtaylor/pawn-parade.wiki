@@ -20,9 +20,11 @@ Free raffle and puzzle contests with prizes to be won!!!
 Sections
 ~~~~~~~~~
 
-* Primary Unrated (K-2) 
-* Elementary Unrated Open (K-5)
-* Middle School Unrated (6-8)
+All sections are unrated.
+
+* Primary (K-2) 
+* Elementary Open (K-5)
+* Middle School (6-8)
 * High School (9-12)
 
 Prizes
@@ -35,7 +37,7 @@ Registration
 
 * Entrance fee is $6 for pre-registrants an $9 for on-site registration
 
-To pre-register, please mail player information (school, name, grade and requested division) and a check made payable to “Harmony Hills PTA” for $6 per player to:
+To pre-register, please mail player information (school, name, grade and requested division) and a check made payable to “*Harmony Hills PTA*” for $6 per player to:
 
   Harmony Hills Elementary School
   Attn: Lisa DeHart
