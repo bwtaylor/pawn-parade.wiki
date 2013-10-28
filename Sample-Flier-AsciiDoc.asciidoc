@@ -1,18 +1,7 @@
 Rackspace Fall 2013 Scholastic Chess Tournament
 -----------------------------------------------
 
-The first ever Rackspace Scholastic Chess Tournament was held on October 26, 2013. Rackspace hosted 319 competitors from about 70 different schools, and the competition was intense. We would like to thank the competitors, parents, coaches, volunteers, and tournament staff for help making the tournament a roaring success. We look forward to doing it all again in the spring. The Rackspace Spring 2014 Scholastic Chess Tournament, and any others we know about, will appear on our http://rackspacechess.com/schedules/san_antonio[San Antonio Schedule] page.
-
-Results
-~~~~~~~
-
-Here are the final results:
-
-* http://files.rackspacechess.com/rax_fall2013_Standings.html[Individual Standings] by section
-* http://files.rackspacechess.com/rax_fall2013_TeamStandings.html[Team Standings] by section 
-* The final http://files.rackspacechess.com/rax_fall2013_Wallchart.html[Wall Chart] for each section
-* The http://www.uschess.org/assets/msa_joomla/XtblMain.php?201310262382.0-15127606[USCF Event Summary], for rated sections, with ratings changes for the player.
-
+Final http://files.rackspacechess.com/rax_fall2013.html[results]
 
 Original Flyer
 --------------
