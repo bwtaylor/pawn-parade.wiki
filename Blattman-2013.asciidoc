@@ -15,10 +15,13 @@ One-day scholastic USCF rated tournament with rated and unrated prizes in 4 sect
 
 Sections
 ~~~~~~~~
+
 * Primary (K-3)
 * Elementary (K-5) 
 * Middle School (K-8)
 * High School (K-12)
+
+All sections use a G/30 time control. Players should bring clocks if they have them. Some clocks will be provided as a convenience. Delay clocks may be set to a 5 second delay: G/25;d5. Notation is expected outside of the primary section. 
 
 Prizes
 ~~~~~~
@@ -26,6 +29,19 @@ Prizes
 Each section will offer individual and team trophies. Individual trophies will be given in two classes: open and unrated. If you have ever played in a USCF rated event and have a rating, you are not eligible to win the unrated prize. Unrated players who win an open trophy may not also win an unrated trophy. Anyone scoring at least 3.5 or better will get a medal or trophy. 
 
 Team awards are based on the top 4 scores (minimum 2) without regard to rated/unrated status.
+
+Schedule
+~~~~~~~~
+
+ 8:00 AM Doors Open
+ 8:30 AM Late Registration Closed, Problem Desk Open
+ 9:00 AM Check-in, Problem Desk Closed
+ 9:30 AM Round 1
+10:45 AM Round 2
+12:00 PM Round 3
+ 1:15 PM Round 4
+ 2:30 PM Round 5
+ 3:45 PM Awards Presentation
 
 Registration
 ~~~~~~~~~~~~
