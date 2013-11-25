@@ -5,6 +5,7 @@ The combined November/December HS Chess tournament will be held at Clark HS in t
 
 Divisions
 ~~~~~~~~~ 
+
 There will be 3 divisions of play.  Division 1 will USCF rated play.  Division 2 will be experienced high school, unrated.  Division 3 will be inexperienced high school and middle school play.  If we get a large number of Division 3 players, we may open a Division 4.  JP Hyltin will run the tournament for Divisions 1 and 2.  I will run the tournament for Division 3 (and 4) if necessary.  We will have medals for Divisions 1, 2 and 3.  If a 4th division opens up, we will have certificates.
 
 Registration
@@ -14,6 +15,7 @@ Registration is free. An email to prior to mailto:williamjones@nisd.net will mak
 
 Concessions
 ~~~~~~~~~~~
+
 Our senior class will run a concession stands with real food (either Chic-fil-a or pizza), snacks and drinks.  If you can support them, please do.
 
 Sets and Clocks
