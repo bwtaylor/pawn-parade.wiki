@@ -20,9 +20,10 @@ Sections
 * Primary (K-3) JTP
 * Elementary (K-5) 
 * Middle School (K-8)
-* High School (K-12)
 
 All sections use a G/30 time control, with no delay (G/30;d0). Players should bring clocks if they have them. Some clocks will be provided as a convenience. Notation is expected outside of the primary section. 
+
+We've had to cancel the High School section, due to limited capacity and high demand in the other sections. Sorry for any inconvenience.
 
 Prizes
 ~~~~~~
