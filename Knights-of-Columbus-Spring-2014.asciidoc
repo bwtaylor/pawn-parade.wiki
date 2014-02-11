@@ -1,3 +1,6 @@
+THIS IS A DRAFT. 
+Everything here is subject to change.
+
 Knights of Columbus Spring 2014 Scholastic Chess Tournament
 -----------------------------------------------------------
 
@@ -53,10 +56,10 @@ Schedule
   9:00 AM Check-in & Problem Desk Closed
   9:45 AM Round 1
  11:15 AM Round 2
- 12:30 PM Round 3
-  1:15 PM Round 4
-  2:30 PM Round 5
-  3:45 PM Awards Presentation
+ 12:45 PM Round 3
+  2:00 PM Round 4
+  3:15 PM Round 5
+  4:30 PM Awards Presentation
 
 Registration
 ~~~~~~~~~~~~
