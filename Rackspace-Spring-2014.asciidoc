@@ -24,17 +24,19 @@ Sections
 This tournament has 8 sections.
 
 * Rated
-** Sprout K-1 U300 JTP
-** Primary K-3 JTP
+** Sprout K-1 U200 JTP
+** Primary K-3 U300 JTP
+** Primary K-3 Open JTP
 ** Elementary K-5 U400
 ** Elementary K-5 Open
 ** Middle/High School K-12 Open
 * Unrated
 ** Novice K-12 (no trophies or teams -- intended for tournament first timers)
-** Middle School 6-8 Unrated
-** High School 9-12 Unrated
+** Elementary K-5 Unrated
+** Middle School K-8 Unrated
+** High School K-12 Unrated
 
-Note that US Chess Federation JTP memberships are FREE for K-3. We will handle new applications.
+Note that US Chess Federation JTP memberships are FREE for Sprout and Primary sections. We will handle new applications.
 
 There is no unrated section (besides Novice with no trophies) available to Elementary players. This is intentional, as we are trying to promote US Chess Federation rated play. US Chess Federation membership must be obtained separately.
 
