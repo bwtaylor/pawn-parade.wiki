@@ -1,6 +1,3 @@
-DRAFT FLYER
------------
-
 Rackspace Spring 2014 Scholastic Chess Tournament
 -------------------------------------------------
 
@@ -22,11 +19,11 @@ Sections
 This tournament has 11 sections.
 
 * Rated
-** Sprout K-1 U200 (JTP allowed) - good for unrated and less experienced rated players 
-** Primary K-3 U300 (JTP allowed) - good for unrated and less experienced rated players
-** Primary K-3 Open (JTP allowed) - good for more advanced players 
-** Elementary K-5 U400 - good for unrated and less experienced rated players
-** Elementary K-5 Open - good for more advanced players
+** Sprout K-1 U200 (JTP allowed) - for UNRATED and less experienced rated players 
+** Primary K-3 U300 (JTP allowed) - for UNRATED and less experienced rated players
+** Primary K-3 Open (JTP allowed) - for advanced players 
+** Elementary K-5 U400 - for UNRATED and less experienced rated players
+** Elementary K-5 Open - for advanced players
 ** Middle School K-8 Open
 ** High School K-12 Open
 * Unrated
@@ -39,11 +36,11 @@ Note that US Chess Federation JTP memberships are FREE for Sprout and Primary se
 
 For all rated sections, unrated players (only) will be eligible for the unrated class prizes.
 
-For all Unrated Sections, the "up and out" rule applies: if you win a prize, you must move up to rated play. This applies to past winners at the Rackspace tournament.
+For all Unrated Sections, the "Up and Out" rule applies: if you win a prize, you must move up to rated play. This applies to past winners here.
 
 Unrated players in K-3 are encouraged to play in the Novice section if they are brand new to tournaments, and the Sprout K-1 U200 or Primary K-3 U300 section if they are ready to compete for individual and team trophies, but want protection from the top rated players. These sections will be comparable or easier in strength to unrated sections they may be used to, and the unrated class prizes will assure the best unrated players get trophies. 
 
-For unrated elementary, MS, and HS unrated players: a limited number of early registrants will have US Chess Federation memberships provided at no charge, while supplies last, and spread evenly across schools. You must register early to win.
+For currently unrated elementary, MS, and HS players interested in getting a USCF rating: a limited number of early registrants will have US Chess Federation memberships provided at no charge, while supplies last, and spread evenly across schools. Winners select prior March 22.
 
 Prizes
 ~~~~~~
