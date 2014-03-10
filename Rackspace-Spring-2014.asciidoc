@@ -16,7 +16,7 @@ One-day scholastic tournament with 5 rounds, offering rated play and unrated sec
 Sections
 ~~~~~~~~
 
-This tournament has 11 sections. All use G/30;d5 time control.
+This tournament has 11 sections. The time control is G/30;d5.
 
 * Rated
 ** Sprout K-1 U200 (JTP allowed) - for UNRATED and less experienced rated players 
@@ -32,20 +32,20 @@ This tournament has 11 sections. All use G/30;d5 time control.
 ** Middle School K-8 Unrated
 ** High School K-12 Unrated
 
-Note that US Chess Federation JTP memberships are FREE for Sprout and Primary sections. We will handle USCF applications.
-
-For all rated sections, unrated players (only) will be eligible for the unrated class prizes.
-
-For all Unrated Sections, the "Up and Out" rule applies: if you win a prize, you must move up to rated play. This applies to past winners here.
+US Chess Federation JTP memberships are FREE for Sprout and Primary sections. We will handle USCF applications.
 
 Unrated players in K-3 are encouraged to play in the Novice section if they are brand new to tournaments, and the Sprout K-1 U200 or Primary K-3 U300 section if they are ready to compete for individual and team trophies, but want protection from the top rated players. These sections will be comparable or easier in strength to unrated sections they may be used to, and the unrated class prizes will assure the best unrated players get trophies. 
 
 For currently unrated elementary, MS, and HS players interested in getting a USCF rating: a limited number of early registrants will have US Chess Federation memberships provided at no charge, while supplies last, and spread evenly across schools. Winners select prior March 22.
 
+For all rated sections, unrated players (only) will be eligible for the unrated class prizes.
+
+For all Unrated Sections, the "Up and Out" rule applies: if you win a prize, you must move up to rated play. This applies to past winners here.
+
 Prizes
 ~~~~~~
 
-We have greatly expanded the number of individual and team trophies. The Novice section will give individual prizes only, no team award. All others will use teams consisting of the 4 best scores, minimum of 2.
+We have expanded the number of individual and team trophies. The Novice section will give individual but not team prizes. Other sections use teams of the 4 best scores, minimum of 2.
 
 Each section will have class prizes to recognize the top girl(s). Rated sections have class prizes for the top unrated players to encourage rated play. Some rated sections will have class prizes based on ratings. E.g. we could add a U700 prize for the top player rated under 700 in an open section. We will add these to provide balance. Several grade class prizes will be given: top kindergardener in K-1 Sprout, top 2nd grader in K-3 Primary Open, top 4th grader in Elementary, top 6th grader, top 7th grader in MS Rated. Top underclassman in HS Rated. A player can only win one prize, and will receive the "highest" prize for which the qualify. 
 
