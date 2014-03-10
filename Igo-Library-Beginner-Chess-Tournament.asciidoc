@@ -1,7 +1,7 @@
 Igo Library Spring 2014 Beginner Chess Tournament
 -------------------------------------------------
 
-This is a 5 round scholastic chess tournament targeting beginners, featuring rated and unrated play. There is no entry fee, but see "Prizes and Donations" below. All students can participate.
+This is a 5 round scholastic chess tournament targeting beginners, featuring rated and unrated play. There is no entry fee (see "Prizes and Donations" below). All students can participate.
 
 Hosted by Castle Chess of San Antonio, a TX nonprofit corporation and the Igo Library, part of the San Antonio Public Library System. There is no entry fee. Participation is open to all students grades K-12.
 
@@ -17,7 +17,7 @@ The tournament will be held in the dual confernece rooms of the Igo Branch Libra
 Sections
 ~~~~~~~~
 
-Tournament capacity is 60 participants, divided among four evenly size sections:
+Tournament capacity is 60 participants. There will be 4 sections:
 
 * UNRATED SECTION
 ** "Beginner" (for grades 4-12)
@@ -26,19 +26,19 @@ Tournament capacity is 60 participants, divided among four evenly size sections:
 ** "Primary" (Unrated K-3, Rated K-3 U400 JTP) 
 ** "Scholastic" (K-12 Unrated, K-12 Rated U500, requires existing USCF Membership)
 
-Unrated players should be comfortable in any of these sections if they heed age restrictions. The RATED sections are designed to introduce unrated players to more formal tournament play. "Touch move / Touch take" rules apply. The Sprout and Primary sections accept USCF free Junior Tournament Player memberships.  The UXXX values are ratings cap, to excludes experienced tournament players.
+Unrated players who meet age restrictions are encouraged to play in any of these sections. The RATED sections are designed to introduce unrated players to more formal tournament play. "Touch move / Touch take" rules apply. The Sprout and Primary sections accept USCF free Junior Tournament Player memberships.  The UXXX ratings caps exclude stronger rated tournament players.
 
 Registration
 ~~~~~~~~~~~~
 
-Registration will open soon. Register online via the tournament http://rackspacechess.com/tournaments/igo_mar2014[page] at rackspacechess.com . Advanced registration is required. Registration closes at 6pm Friday Mar 21. In the Sprout and Primary sections, we will submit JTP memberships for players. For the Scholastic section, you must obtain your own https://secure2.uschess.org/webstore/member.php[USCF membership] prior to registration.
+Registration will open soon. Register online via the tournament http://rackspacechess.com/tournaments/igo_mar2014[page] at rackspacechess.com . Advanced registration is required. Registration closes at 6pm Friday Mar 21. For the Scholastic section, you must obtain your own https://secure2.uschess.org/webstore/member.php[USCF membership] prior to registration. Free JTP memberships will be provided for Sprout and Primary players.
 
 Equipment and Spectators
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-Castle Chess will provide boards and sets and some clock. Games use a clock if both players agree or the tournament directors introduce it for slow running games. 
+Castle Chess will provide boards and sets and some clocks, which will only be used if both players want it or the tournament directors introduce it for slow running games. 
 
-Some spectator seating can be accommodated in the playing rooms. Other areas of the library and ground are available. There is a park immediately adjacent to the library.
+Some spectator seating is available in the playing rooms. Other areas of the library and grounds are available.
 
 Schedule
 ~~~~~~~~
