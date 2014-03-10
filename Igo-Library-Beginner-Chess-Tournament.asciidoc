@@ -17,26 +17,26 @@ The tournament will be held in the dual confernece rooms of the Igo Branch Libra
 Sections
 ~~~~~~~~
 
-The library has capacity for a tournament of up to 60 participants. This capacity will be divided evenly among the following four sections, which each run as an independent competition:
+Tournament capacity is 60 participants, divided among four evenly size sections:
 
 * UNRATED SECTION
 ** "Beginner" (for grades 4-12)
 * RATED SECTION
-** "Sprout"  (Unrated K-1, Rated K-3 U200 using Free JTP USCF Memberships) 
-** "Primary" (Unrated K-3, Rated K-3 U400 using Free JTP USCF Memberships) 
+** "Sprout"  (Unrated K-1, Rated K-3 U200 JTP) 
+** "Primary" (Unrated K-3, Rated K-3 U400 JTP) 
 ** "Scholastic" (Rated 4-12 U500, requires Pre-existing USCF Membership)
 
-The RATED sections are designed to introduce unrated players to more formal tournament play. The Sprout and Primary section will leverage the US Chess Federation's free Junior Tournament Player program which allows K-3 aged players to compete in a rated event and establish a chess rating. Unrated players should be comfortable joining any of these sections. Rated players must have ratings UNDER the UXXX ratings cap, which excludes more experienced tournament players.
+The RATED sections are designed to introduce unrated players to more formal tournament play. The Sprout and Primary sections accept USCF free Junior Tournament Player memberships. Unrated players should be comfortable in any of these sections. The UXXX values are ratings cap, to excludes experienced tournament players.
 
 Registration
 ~~~~~~~~~~~~
 
-Register online via the tournament http://rackspacechess.com/tournaments/igo_mar2014[page] at rackspacechess.com . Because of limited capacity and tight schedules, advanced registration is required. Registration closes at 6pm Friday Mar 21. In the Sprout and Primary sections, we will handle submission of free USCF memberships. For the Scholastic section, you must obtain your own https://secure2.uschess.org/webstore/member.php[USCF membership] prior to registration.
+Register online via the tournament http://rackspacechess.com/tournaments/igo_mar2014[page] at rackspacechess.com . Advanced registration is required. Registration closes at 6pm Friday Mar 21. In the Sprout and Primary sections, we will submit JTP memberships for players. For the Scholastic section, you must obtain your own https://secure2.uschess.org/webstore/member.php[USCF membership] prior to registration.
 
 Equipment and Spectators
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-Castle Chess will provide boards and sets and some clocks may be available. A clock set to the G/30 time control may be used if both players agree. We may introduce clocks to games that are straggling near the end of the round to keep the tournament on time. 
+Castle Chess will provide boards and sets and some clock. Games use a clock if both players agree or the tournament directors introduce it for slow running games. 
 
 Some spectator seating can be accommodated in the playing rooms. Other areas of the library and ground are available. There is a park immediately adjacent to the library.
 
@@ -59,9 +59,9 @@ If the tournament runs more than 20 minutes behind, Round 5 will be cancelled, a
 Prizes and Donations
 ~~~~~~~~~~~~~~~~~~~~
 
-We will announce the top 5 individual winners in each section. To encourage the spirit of beginner chess, we will not offer team prizes, but we encourage participants to wear school shirts and we will avoid pairing kids from the same school if possible.
+We will announce the top 5 places in each section. We will NOT track team standings, but will avoid pairing kids from the same school, if possible.
 
-Because there is no entry fee, there are no guaranteed trophies or prize, but we will try to provide something depending on donations. We will read the following donation statement during the tournament: 
+We will try to provide prizes depending on donations, but none are guaranteed. We will read the following donation statement during the tournament: 
 
    SA Castle Chess is a Texas nonprofit corporation whose mission is to promote chess in educational and 
    charitable ways. We are able to host this event and others like it only with the support and contributions 
