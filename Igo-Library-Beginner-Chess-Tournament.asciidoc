@@ -22,9 +22,9 @@ The library has capacity for a tournament of up to 60 participants. This capacit
 * UNRATED SECTION
 ** "Beginner" (for grades 4-12)
 * RATED SECTION
-* "Sprout" Unrated K-1,  Rated K-3 U200  (Free JTP Rated Play) 
-* "Primary" Unrated K-3, Rated K-3 U400  (Free JTP Rated Play)
-* "Scholastic" 4-12 U500 (Requires Pre-existing USCF Membership)
+** "Sprout"  (Unrated K-1, Rated K-3 U200 using Free JTP USCF Memberships) 
+** "Primary" (Unrated K-3, Rated K-3 U400 using Free JTP USCF Memberships) 
+** "Scholastic" (Rated 4-12 U500, requires Pre-existing USCF Membership)
 
 The RATED sections are designed to introduce unrated players to more formal tournament play. The Sprout and Primary section will leverage the US Chess Federation's free Junior Tournament Player program which allows K-3 aged players to compete in a rated event and establish a chess rating. Unrated players should be comfortable joining any of these sections. Rated players must have ratings UNDER the UXXX ratings cap, which excludes more experienced tournament players.
 
