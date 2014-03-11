@@ -16,7 +16,7 @@ One-day scholastic tournament with 5 rounds, offering rated play and unrated sec
 Sections
 ~~~~~~~~
 
-This tournament has 11 sections. The time control is G/30;d5.
+This tournament has 11 sections. The time control is G/30+5 (increment, not delay). Live ratings will be used.
 
 * Rated
 ** Sprout K-1 U200 (JTP allowed) - for UNRATED and less experienced rated players 
@@ -47,7 +47,7 @@ Prizes
 
 We have expanded the number of individual and team trophies. The Novice section will give individual but not team prizes. Other sections use teams of the 4 best scores, minimum of 2.
 
-Each section will have class prizes to recognize the top girl(s). Rated sections have class prizes for the top unrated players to encourage rated play. Some rated sections will have class prizes based on ratings. E.g. we could add a U700 prize for the top player rated under 700 in an open section. We will add these to provide balance. Several grade class prizes will be given: top kindergardener in K-1 Sprout, top 2nd grader in K-3 Primary Open, top 4th grader in Elementary, top 6th grader, top 7th grader in MS Rated. Top underclassman in HS Rated. A player can only win one prize, and will receive the "highest" prize for which the qualify. 
+Each section will have class prizes to recognize the top girl(s). Rated sections have class prizes for the top unrated players to encourage rated play. Some rated sections will have class prizes based on ratings. E.g. we could add a U700 prize for the top player rated under 700 in an open section. We will add these to provide balance. Several grade class prizes will be given: top kindergardener in K-1 Sprout, top 2nd grader in K-3 Primary Open, top 4th grader in Elementary, top 6th grader, top 7th grader in MS Rated. Top underclassman in HS Rated. A player can only win one prize: the "highest" prize for which the qualify. 
 
 Schedule:
 ~~~~~~~~~
