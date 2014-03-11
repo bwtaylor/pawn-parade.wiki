@@ -11,7 +11,7 @@ Hosted by Rackspace
 
 One-day scholastic tournament with 5 rounds, offering rated play and unrated sections. Sets and some clocks will be provided.
 
-*Free Entry!!! Free Food!!! Free T-Shirts!! Great Prizes!!!*
+*Free Entry!! Free Food!! Free T-Shirts!! Great Prizes!!*
 
 Sections
 ~~~~~~~~
@@ -27,7 +27,7 @@ This tournament has 11 sections. The time control is G/30+5 (increment, not dela
 ** Middle School K-8 Open
 ** High School K-12 Open
 * Unrated
-** Novice K-12 - intended for tournament first timers, there are no trophies
+** Novice K-12 - intended for tournament first timers, no teams
 ** Elementary K-5 Unrated 
 ** Middle School K-8 Unrated
 ** High School K-12 Unrated
