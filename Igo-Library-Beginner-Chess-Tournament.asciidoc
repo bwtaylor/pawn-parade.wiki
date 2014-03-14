@@ -21,7 +21,7 @@ Tournament capacity is 60 participants. There will be 4 sections:
 
 * UNRATED SECTION
 ** "Beginner" (for grades 4-12)
-* RATED SECTION
+* RATED SECTIONS
 ** "Sprout"  (Unrated K-1, or Rated K-3 U300 JTP) 
 ** "Primary" (Unrated K-3 or Rated K-3 U400 JTP) 
 ** "Elementary" (K-5 Unrated or K-12 Rated U300, requires USCF Membership)
