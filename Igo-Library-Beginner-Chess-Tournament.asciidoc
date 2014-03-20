@@ -25,7 +25,8 @@ Tournament capacity is 60 participants. There will be 4 sections:
 ** "Sprout"  (Unrated K-1, or Rated K-3 U300 JTP) 
 ** "Primary" (Unrated K-3 or Rated K-3 U400 JTP) 
 ** "Elementary" (K-5 Unrated or K-12 Rated U300, requires USCF Membership)
-** "Scholastic" (K-12 Unrated, K-12 Rated U500, requires USCF Membership)
+** "Scholastic U500" (K-12 Unrated, K-12 Rated U500, requires USCF Membership)
+** "Scholastic U1000" (K-12 Rated U1000, requires USCF Membership)
 
 Unrated players who meet age restrictions are encouraged to play in any of these sections. The RATED sections are designed to introduce unrated players to more formal tournament play. "Touch move / Touch take" rules apply. The Sprout and Primary sections accept USCF free Junior Tournament Player memberships.  The UXXX ratings caps exclude stronger rated tournament players.
 
