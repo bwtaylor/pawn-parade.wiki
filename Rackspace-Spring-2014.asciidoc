@@ -16,7 +16,7 @@ One-day scholastic tournament with 5 rounds, offering rated and unrated sections
 Sections
 ~~~~~~~~
 
-This tournament has 11 sections. The time control is G/30+5 (increment, not delay). Ratings will use the April USCF supplement. Rated players must play in rated sections. Unrated sections are for unrated players only.
+This tournament has 11 sections. The time control is G/30+5 (increment, not delay). Ratings are taken from the April USCF supplement. Rated players must play in rated sections.
 
 * Rated
 ** Sprout K-1 U200 (JTP allowed) - for UNRATED and less experienced rated players 
@@ -36,7 +36,7 @@ US Chess Federation JTP memberships are FREE for Sprout and Primary sections. We
 
 Unrated players in K-3 are encouraged to play in the Novice section if they are brand new to tournaments, and the Sprout K-1 U200 or Primary K-3 U300 section if they are ready to compete for individual and team trophies, but want protection from the top rated players. These sections will be comparable or easier in strength to unrated sections they may be used to, and the unrated class prizes will assure the best unrated players get trophies. 
 
-For currently unrated elementary, MS, and HS players interested in getting a USCF rating: a limited number of early registrants will have US Chess Federation memberships provided at no charge, while supplies last, and spread evenly across schools. Winners select prior March 22.
+For currently unrated elementary, MS, and HS players interested in getting a USCF rating: a limited number of early registrants will have US Chess Federation memberships provided at no charge, while supplies last, and spread evenly across schools. 
 
 For all rated sections, unrated players (only) will be eligible for the unrated class prizes.
 
