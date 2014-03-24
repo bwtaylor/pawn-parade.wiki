@@ -1,5 +1,5 @@
 Indian Creek Chess Tournament
------------------------------------------------------------
+-----------------------------
 
 This is five round swiss tournament, with rated and unrated sections. Rated sections require USCF membership, which for Sprout and Primary sections may be a *free* "JTP" program USCF membership. 
 
