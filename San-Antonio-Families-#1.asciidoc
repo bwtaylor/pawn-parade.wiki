@@ -3,7 +3,7 @@ San Antonio Families Chess Tournament #1
 
 This is a 3 round swiss system chess tournament for advanced kids and adults. Participation is open to anyone who is rated above 500. All games are rated and use the (slow paced) time control of G/90;d5. The purpose of this tournament is to prepare advanced kids to play deeper chess against tougher opponents. 
 
-The tournament is organized by Castle Chess of San Antonio (USCF Affiliate A6043024) and co-sponsored by the San Antonio Chess Club.
+The tournament is organized by Castle Chess of San Antonio (USCF Affiliate A6043024) and co-sponsored by the San Antonio Chess Club. It is expected to be repeated monthly.
 
 Location
 ~~~~~~~~
