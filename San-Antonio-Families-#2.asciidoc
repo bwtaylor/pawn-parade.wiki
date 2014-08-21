@@ -3,14 +3,14 @@ San Antonio Families Chess Tournament #2
 
 Register online at the http://homemail.org/chesstournaments/[registration site]. 
 
-This is a 3 round USCF rated swiss system chess tournament for advanced kids and adults. Participation is open to anyone who is rated at least 500. Games use the slow paced increment time control of G/60+30. Non-beginners of all ages, both kids and adults, can challenge others at their level in a family friendly setting.
+This is a 3 round USCF rated swiss system chess tournament for advanced kids and adults. Participation is open to anyone who is rated at least 500. Games use the slow increment time control of G/60+30. Non-beginners of all ages, both kids and adults, can challenge others at their level in a family friendly setting.
 
-The tournament is organized by Castle Chess of San Antonio (USCF Affiliate A6043024), in a spirit of friendly cooperation with the San Antonio Chess Club, whose members are welcome. This is the 2nd tournament in the new monthly tradition.
+The tournament is organized by Castle Chess of San Antonio (USCF Affiliate A6043024), in a spirit of friendly cooperation with the San Antonio Chess Club, whose members are welcome.
 
 Location
 ~~~~~~~~
 
-The tournament will be held in Geekdom Event Center in the Weston Centre building, downtown. Free Parking is available in the Weston Centre parking garage. Take Travis to Soledad and enter the Weston garage from Soledad. Take the elevators down and enter the Weston Centre lobby. 
+The tournament will be held in Geekdom Event Center in the Weston Centre building, downtown. Free Parking is available in the Weston Centre parking garage. Enter from Soledad.
 
    Weston Centre, Geekdom Event Center (11th floor)
    112 E Pecan St
@@ -21,20 +21,20 @@ Sections
 
 A variable number of small sections will formed by dividing the player pool in rank order by USCF rating, so that sections are roughly evenly sized with no more than 8 players per section.
 
-A maximum of 56 players are allowed for San Antonio Families #2. This means up to 7 sections each of at most 8 players. Players must have official USCF rating of at least 500 (scholastic and adult) and may not be unrated.
+A maximum of 56 players are allowed for San Antonio Families #2. This means up to 7 sections each of at most 8 players. 
 
-Use of clocks and taking of notation is required and will be enforced of all players in all sections. The 30 second increment gives ample time to take notation on every move, which is required. Sets and notation sheets will be provided. Please bring clocks.
+Use of clocks and taking of notation is required and will be enforced of all players in all sections. Sets and notation sheets will be provided. Please bring clocks.
 
-Under some circumstances, sections will be allowed to play a rated "bonus game". A bonus game does NOT count towards prizes, which are always awarded based on three rounds. Players of a section that completes all three games by 3pm will be eligible to play the bonus game.
+Under some circumstances, sections will be allowed to play a rated "bonus game" that does NOT count towards prizes. Players of a section that completes all three games by 3pm will be eligible to play the bonus game.
 
 Registration
 ~~~~~~~~~~~~
 
 Register online at the http://homemail.org/chesstournaments/[registration site] . 
 
-The entry fee is $20 if payment is received via paypal by Thursday prior; otherwise $25 on site. On Site registration is allowed prior to the tournament from 8:15am to 8:45am, and is subject to space availability. If you paid in advance, you will be paired and you clock will be started even if you are not present, per USCF rules. If you have not registered and paid by 8:45 sharp, you have not entered the tournament. Because of the 8 player maximum section size, you likely will not be able to play in the tournament. Walk-ins should check the registration page to see if the tournament has space available.
+The entry fee is $20 if payment if received online via paypal by Thursday prior; otherwise $25 on site. On Site registration is allowed from 8:15am to 8:45am, subject to space availability. If you paid in advance, you will be paired and your clock started even if you are not present, per USCF rules. At 8:45am sharp, pairings will be made and unpaid players are not paired.  Walk-ins should check the registration page to see if the tournament has space available.
 
-Refund policy: full refunds are available if requested in any medium by midnight Wednesday of the week before the event. After that, no refund is allowed. Registration is not transferrable -- one player may not hold a spot for another.
+Refund policy: full refunds are available if requested in any medium by midnight Wednesday of the week before the event. After that, no refund is allowed. Registrations may not be transferred.
 
 Prizes
 ~~~~~~
@@ -47,7 +47,7 @@ Based on 30 players, the top section prizes will be $120 for 1st, $60 for 2nd. I
 
 One trophy will be awarded to the top "family", by adding the best two section scores of family members. This can be parent/child, or siblings, or any other family relationship.
 
-Because of the small sections and the small number of rounds, we will NOT prearrange 1/2 point byes. Zero-point byes are allowed - please tell the director if you have to leave early.
+Because of the small sections and the small number of rounds, we will NOT prearrange 1/2 point byes. Zero-point byes are allowed.
 
 Schedule
 ~~~~~~~~
