@@ -1,7 +1,9 @@
 3rd Rackspace Scholastic Chess Tournament
 -----------------------------------------
 
-One-day scholastic tournament with 5 rounds, offering rated and unrated sections. Sets and some clocks are provided.
+One-day 5 round scholastic tournament, with rated and unrated sections.
+
+*IMPORTANT CHANGE* from prior tournaments: *NO WALK INS*. To eliminate delays and improve security, you MUST register by 6pm, Friday Oct 3rd.
 
 Oct 4, 2014. 7:30 AM - 5:30 PM
 
@@ -16,11 +18,57 @@ No Entry Fee. Great individual and team prizes.
 Sections
 ~~~~~~~~
 
-The sections are to be determined. There will be rated and unrated sections. Rated players may not play in the unrated sections. Past winners of unrated sections must "move up".
+This tournament has 12 sections. The time control is G/30+5 (increment, not delay). Ratings are taken from the October USCF supplement. 
+
+* Rated
+** Sprout K-1 U200 (JTP allowed) - for UNRATED, novice, and less experienced rated players 
+** Primary K-3 U300 (JTP allowed) - for UNRATED, novice, and less experienced rated players
+** Primary K-3 Open (JTP allowed) - for experienced players 
+** Elementary K-5 U400 - for UNRATED and less experienced rated players
+** Scholastic K-12 U600 - for intermediate rated players
+** Elementary K-5 Open
+** Middle School K-8 Open
+** High School K-12 Open
+* Unrated
+** Novice 4-12 - tournament first timers, no teams
+** Elementary 4-5 Unrated 
+** Middle School 4-8 Unrated
+** High School 4-12 Unrated
+
+Players with a USCF rating MUST play in rated sections. 
+
+Kids in K-3 must play in rated sections. We will automatically handle USCF registrations for Sprout and Primary sections. Just register normally. The USCF JTP memberships are FREE.
+
+For all Unrated Sections, the "Up and Out" rule applies: if you win a prize, you must move up to rated play. Novice section is for kids who have never played in any tournament. Tournament Directors will enforce these rules by changing your section.
+
+Schedule:
+~~~~~~~~~
+
+   Checkin & Problem Resolution: 7:30
+   Checkin Closed: 8:30 . Late arrivals get 1/2 point bye in round 1.
+   Round 1:  9:00am
+   Withdraw No Shows: 10am
+   Round 2: 10:30am
+   Lunch
+   Round 3: 12:30pm
+   Round 4:  2:00pm
+   Round 5:  3:30pm
+   Awards:   5:30pm
 
 Registration
 ~~~~~~~~~~~~
 
-Registration will open about a month before the tournament. 
+Registration will open in mid September.
+
+The first 20 unrated players, grades 4-12, who register for a rated section will have their USCF memberships paid for by Rackspace. All players K-3 will get USCF memberships, using the free JTP program.
 
 Due to the difficulties with processing walk ins and late registrations, you must pre-registration to play. Registration will close Friday Oct 3 at 6pm. There will be *No walk-ins or or late additions* accepted. 
+
+For more information, please contact Karin Johnson at karin.johnson@rackspace.com.
+
+Location
+~~~~~~~~
+
+Rackspace is at Walzem & I-35 in the former Windsor Park Mall, enter off Walzem just east of I-35 (by IHOP and Firestone) or from the I-35 northbound access road just south of Walzem.
+
+
