@@ -4,8 +4,8 @@
 One-day 5 round scholastic tournament, with rated and unrated sections.
 
 *IMPORTANT POLICY CHANGE*: All participants must have their parent or guardian sign the Rackspace http://files.rackspacechess.com/MinorParticipantAgreement.pdf[Minor Participant Agreement] (MPA), and must have an adult supervisor on site at all times during the tournament that is either
-. Their parent or legal guardian who files the http://files.rackspacechess.com/ParentSignatureSheet.pdf[Parent Signature Sheet] 
-. A coach collecting parent signatures using the http://files.rackspacechess.com/TeamSignatureSheet.pdf[Team Signature Sheet]. 
+* Their parent or legal guardian who files the http://files.rackspacechess.com/ParentSignatureSheet.pdf[Parent Signature Sheet] 
+* A coach collecting parent signatures using the http://files.rackspacechess.com/TeamSignatureSheet.pdf[Team Signature Sheet]. 
 
 For more information about the MPA, see the http://files.rackspacechess.com/MPA_FAQ.html[FAQ].
 
