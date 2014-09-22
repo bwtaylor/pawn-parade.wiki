@@ -10,7 +10,7 @@ One-day 5 round scholastic tournament, with rated and unrated sections. Registra
 
 For more information about the MPA, see the http://files.rackspacechess.com/MPA_FAQ.html[FAQ].
 
-*IMPORTANT REGISTRATION CHANGE* To eliminate delays and improve security, you MUST register online by 6pm, Friday Oct 3rd. If you do not, you will not play. *NO WALK INS*. 
+*IMPORTANT REGISTRATION CHANGE* To eliminate delays and improve security, you MUST register online by 3pm, Friday Oct 3rd. If you do not, you will not play. *NO WALK INS*. 
 
 Oct 4, 2014. 7:30 AM - 5:30 PM
 
@@ -28,21 +28,21 @@ Sections
 This tournament has 12 sections. The time control is G/30+5 (increment, not delay). Ratings are taken from the October USCF supplement. 
 
 * Rated
-** Sprout K-1 U200 (JTP allowed) - for UNRATED, novice, and less experienced rated players 
-** Primary K-3 U300 (JTP allowed) - for UNRATED, novice, and less experienced rated players
-** Primary K-3 Open (JTP allowed) - for experienced players 
-** Elementary K-5 U400 - for UNRATED and less experienced rated players
-** Scholastic K-12 U600 - for intermediate rated players
-** Elementary K-5 Open
-** Middle School K-8 Open
 ** High School K-12 Open
+** Middle School K-8 Open
+** Elementary K-5 Open
+** Primary K-3 Open (JTP allowed) - for experienced players 
+** Scholastic K-12 U600 - for intermediate rated players
+** Elementary K-5 U400 - for UNRATED and less experienced rated players
+** Primary K-3 U300 (JTP allowed) - for UNRATED, novice, and less experienced rated players
+** Sprout K-1 U200 (JTP allowed) - for UNRATED, novice, and less experienced rated players 
 * Unrated
-** Novice 4-12 - tournament first timers, no teams
-** Elementary 4-5 Unrated 
-** Middle School 4-8 Unrated
 ** High School 4-12 Unrated
+** Middle School 4-8 Unrated
+** Elementary 4-5 Unrated 
+** Novice 4-12 - tournament first timers, no teams
 
-Players with a USCF rating MUST play in rated sections. 
+Players with a USCF rating MUST play in rated sections, not unrated sections. 
 
 Kids in K-3 must play in rated sections. We will automatically handle USCF registrations for Sprout and Primary sections. Just register normally. The USCF JTP memberships are FREE.
 
