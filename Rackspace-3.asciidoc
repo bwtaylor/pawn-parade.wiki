@@ -1,6 +1,10 @@
-*Registration is now Closed. No Walk-ins or Late Registrations will be accepted.*
+The Tournament is complete. Here are the final results:
 
-If you are on the waiting list, stand-by. We will juggle capacity to take people off in the order they registered. We will contact you via email by tonight to let you know if you have a spot. The tournament page will show any changes we make also.
+* http://files.rackspacechess.com/rax3-standings.html[Standings]
+* http://files.rackspacechess.com/rax3-team-standings.html[Team Standings]
+* http://www.uschess.org/msa/XtblMain.php?201410040122.0-15512102[USCF Rating Report]
+
+Note that the USCF Rating Report orders ties in descending order of new rating, not in the tiebreak order. The standings order is official and final.
 
 3rd Rackspace Scholastic Chess Tournament
 -----------------------------------------
