@@ -24,7 +24,7 @@ Create rails user & add to rvm group
     ssh-keygen
     passwd rails # if desired, or use ssh key
 
-Add you public key ~/.ssh/id_rsa.pub to your fork of pawn-parade's github deploy keys
+Add you public key ~/.ssh/id_rsa.pub as a deploy key for your github fork of pawn parade
 
 Install Pawn Parade
 
@@ -146,3 +146,5 @@ Now run unicorn:
 And restart nginx:
  
     systemctl restart nginx.service
+
+This doesn't cover SSL Cert installation.
