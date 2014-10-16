@@ -26,6 +26,7 @@ Sections
 ** Elementary K-5 U400
 ** Elementary K-5 Open
 ** Scholastic K-12 U600
+** Scholastic K-12 U1000
 ** Scholastic K-12 Open
 
 Sprout and Primary are rated, and require JTP or regular USCF membership. 
