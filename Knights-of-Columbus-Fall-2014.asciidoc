@@ -1,7 +1,8 @@
-*The Tournament is Full. Registration is closed.* 
+The tournament is complete.
 
-Registration has closed early, because the waiting list will likely cover any space that opens up.
-
+http://www.uschess.org/msa/XtblMain.php?201410258182.0-15127606[USCF Rating Report]
+http://files.castle-chess.org/KofC_Fall2014_FinalStandings.html[Final Standings]
+http://files.castle-chess.org/KofC_Fall2014_FinalTeamStandings.html[Final Team Standings]
 Knights of Columbus Fall 2014 Scholastic Chess Tournament
 ---------------------------------------------------------
 
@@ -30,14 +31,11 @@ Sections
 ** Elementary K-5 U400
 ** Elementary K-5 Open
 ** Scholastic K-12 U600
-** Scholastic K-12 U1000
-** Scholastic K-12 Open
+** Scholastic K-12 Open (merged with Scholastic K-12 U1000)
 
 Sprout and Primary are rated, and require JTP or regular USCF membership. 
 
-There will be a "class prize" for the top unrated player(s) in the U300, U400, and U600 sections. The November Supplement will be used. Players might gain or lose eligibility for their section if their rating changes after registration. The TDs may move them as needed.
-
-All sections use G/25;+10 time control (increment, not delay). Players should bring clocks if they have them. Some clocks will be provided as a convenience. Notation is required for Elementary open, and Scholastic U1000 and Open sections. A time penalty may be imposed in these sections for failure to take notation outside of time trouble.
+All sections use G/30;d5 time control (increment, not delay). Players should bring clocks if they have them. Some clocks will be provided as a convenience. Notation is required for Elementary open, and Scholastic U1000 and Open sections. A time penalty may be imposed in these sections for failure to take notation outside of time trouble.
 
 Prizes
 ~~~~~~
@@ -64,16 +62,4 @@ Schedule
 Registration
 ~~~~~~~~~~~~
 
-*PLEASE NOTE THE TOURNAMENT IS FULL. Registration is closed.*
-
-Because the tournament is full, there will be *NO WALKINS*. Players who are not already registered won't be able to play.
-
-Payment is due on site by 9AM, Oct 25.
-
-Teams with 4 players or more players who register and pay in batch will get a discounted $8 entry fee. Contact Castle Chess register@sacastle.org for details or other registration questions.
-
-Register online by 10pm Friday, Oct 25, 2014 and pay $10 via cash or check onsite. Registration proceeds cover tournament costs and prizes and go to Castle Chess, a Texas nonprofit corporation.
-
-All sections require some form of USCF membership. Existing memberships must be renewed if expired.  Sprout (K-1) and Primary (K-3) section players are eligible for FREE "JTP" USCF memberships, provided they have never been regular USCF members. Castle Chess will handle all JTP membership submissions.
-
-Questions? Contact Castle Chess: register@sacastle.org . 
+The tournament is complete
