@@ -24,23 +24,24 @@ Sections
 ~~~~~~~~
 
 * Rated
-** Sprout K-1 Open
-** Primary K-3 U250
+** Sprout K-1 U250
+** Primary K-3 U300
 ** Primary K-3 Open
-** Scholastic K-12 U400
+** Elementary K-5 U400
 ** Elementary K-5 Open
-** Scholastic K-12 Open 
+** Scholastic K-12 U600
+** Scholastic K-12 Open
 
-Sprout and Primary sections allow JTP or regular USCF membership.
+Sprout and Primary sections allow either free JTP or regular USCF membership.
 
-Unrated players: we recommend playing in the Sprout K-1, Primary K-3 U250, or Scholastic K-12 U400 sections.
+Unrated players: we recommend playing in the Sprout K-1, Primary K-3 U300, Elementary K-5 U400, or Scholastic K-12 U600 sections. 
 
 All sections use G/25;d5 time control. Players should bring clocks if they have them. Some clocks will be provided as a convenience. Notation is required for Elementary open, and Scholastic Open sections. A time penalty may be imposed in these sections for failure to take notation outside of time trouble.
 
 Prizes
 ~~~~~~
 
-Each section offers individual and team trophies. Team awards are based on the top 4 scores (minimum 2) without regard to rated/unrated status. In the "Scholastic K-12" sections, school teams from different grade ranges compete against each other. 
+Each section offers individual and team trophies. Team awards are based on the top 4 scores (minimum 2) without regard to rated/unrated status. In the "Scholastic K-12" sections, school teams from different grade ranges do compete against each other. 
 
 Schedule
 ~~~~~~~~
